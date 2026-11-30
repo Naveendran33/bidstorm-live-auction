@@ -1,0 +1,5 @@
+package com.bidstorm.entity.enums;
+
+public enum UserRole {
+    BIDDER,SELLER,ADMIN
+}
